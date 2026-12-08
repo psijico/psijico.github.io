@@ -1,5 +1,39 @@
-# Bradley Lawrence | Portfolio application update
+# Bradley Lawrence | Technical Portfolio
 
-Upload the contents of this ZIP to the root of psijico/psijico.github.io (main branch). Keep the application playbook and editable Word files private. The public website contains four resumes and one technical skills sheet. Existing style and project cards are preserved.
+Personal technical portfolio showcasing my professional experience, independent engineering projects, hardware modifications, embedded systems, and software development.
 
-After deployment, check all resume links and the public repository links.
+**Live website:** https://psijico.github.io/
+
+## About Me
+
+Self-taught technical operations professional based on Florida's Space Coast, with approximately seven years of experience in regulated operations, equipment troubleshooting, technical documentation, and team leadership.
+
+Currently seeking opportunities in aerospace, defense, electronics, hardware integration and testing, embedded systems, automation, and technical support.
+
+## Featured Projects
+
+- **[Channels+](https://github.com/psijico/channels-plus)** — Android TV home screen integration.
+- **[Pocket Lagoon](https://github.com/psijico/pocket-lagoon)** — Android fishing game.
+- **Ace Combat 5 Static Recompilation** — Experimental native PC implementation using C/C++, SDL, and OpenGL.
+- **Arduino Hydroponics Controller** — Embedded instrumentation, sensor monitoring, and automated pump control.
+- **Xbox 360 Hardware & Firmware** — Board-level soldering, NAND programming, and custom firmware.
+- **PlayStation 3 Development** — Firmware modification, debugging, and C++ development.
+- **PlayStation 2 Linux** — Legacy systems configuration and troubleshooting.
+
+## Technical Skills
+
+`C/C++` `Kotlin` `Arduino` `Embedded Systems` `Electronics` `Soldering` `Hardware Troubleshooting` `Linux` `Git` `Android SDK` `Reverse Engineering` `Instrumentation`
+
+## Professional Resources
+
+Visit my portfolio for detailed project descriptions, technical qualifications, professional experience, and downloadable career-specific resumes.
+
+## Contact
+
+- **Email:** failfallunited@gmail.com
+- **LinkedIn:** [Bradley Lawrence](https://www.linkedin.com/in/bradley-lawrence-a39231455/)
+- **GitHub:** [psijico](https://github.com/psijico)
+
+---
+
+© 2026 Bradley Lawrence. All rights reserved.
