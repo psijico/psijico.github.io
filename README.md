@@ -9,3 +9,6 @@
 The PS2 project is unreleased. No phone number is intended for public display.
 
 Version 3.1: expanded technical project descriptions and dedicated toolkit section.
+
+## Version 3.3
+Upload index.html, style.css and script.js together. Public repositories appear first; contribution text and section spacing are corrected. Styles and script are versioned in HTML to avoid stale browser caches.
