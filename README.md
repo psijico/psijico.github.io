@@ -7,3 +7,5 @@
 5. After deployment, visit https://psijico.github.io/ and test the cards and resume links.
 
 The PS2 project is unreleased. No phone number is intended for public display.
+
+Version 3.1: expanded technical project descriptions and dedicated toolkit section.
