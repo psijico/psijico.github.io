@@ -14,6 +14,7 @@ Currently seeking opportunities in aerospace, defense, electronics, hardware int
 
 - **[Channels+](https://github.com/psijico/channels-plus)** — Android TV home screen integration.
 - **[Pocket Lagoon](https://github.com/psijico/pocket-lagoon)** — Android fishing game.
+- **[Fields of Command](https://fieldsofcommand.github.io/)** (work in progress) — Browser-based text and multiple-choice military strategy game with a live battlefield map. [Source](https://github.com/FieldsOfCommand/fieldsofcommand.github.io).
 - **Ace Combat 5 Static Recompilation** — Experimental native PC implementation using C/C++, SDL, and OpenGL.
 - **Arduino Hydroponics Controller** — Embedded instrumentation, sensor monitoring, and automated pump control.
 - **Xbox 360 Hardware & Firmware** — Board-level soldering, NAND programming, and custom firmware.
